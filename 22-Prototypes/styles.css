@@ -1,0 +1,44 @@
+/* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    section {
+      height: 100vh; /* Ocupa toda la altura de la pantalla */
+      display: flex;
+      justify-content: center; /* Centrar horizontal */
+      align-items: center; /* Centrar vertical */
+      text-align: center;
+      padding: 2rem;
+    }
+
+    /* Colores de ejemplo para diferenciar secciones */
+    #hero { background: #efb7b7; }
+    #benefits { background: #e8f4fd; }
+    #testimonials { background: #fdf2e9; }
+    #about-product { background: #f0f0f0; }
+    #about-us { background: #e9f7ef; }
+    #success-stories { background: #fce4ec; }
+    #pricing { background: #fff3cd; }
+    #faq { background: #e2e3e5; }
+    #final-cta { background: #d1ecf1; }
+    footer {
+      background: #343a40;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    footer a {
+      color: #ffc107;
+      margin: 0 5px;
+      text-decoration: none;
+    }
